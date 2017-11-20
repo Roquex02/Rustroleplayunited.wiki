@@ -31,3 +31,6 @@
 
 ### Penguin:
 ![](https://i.imgur.com/BBG4I94.jpg)
+
+## Animal spawn locaties:
+![](https://i.imgur.com/BCIV9ZK.png)
