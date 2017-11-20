@@ -1,8 +1,8 @@
 # Animals
-## Wij maken op RRPU gebruik van custom animals.
-## De custom animals kan je vinden op bepaalde plekken zie onderaan pagina.
+### Wij maken op RRPU gebruik van custom animals.
+### De custom animals kan je vinden op bepaalde plekken zie onderaan pagina.
 
-## De animals zijn eigenlijk een zombie of husk met een bepaalde texture over hem heen. Hiervoor heb je geen optifine nodig. We raden dit wel aan als je een iets mindere computer hebt!
+### De animals zijn eigenlijk een zombie of husk met een bepaalde texture over hem heen. Hiervoor heb je geen optifine nodig. We raden dit wel aan als je een iets mindere computer hebt!
 
 # Animal Lijst:
 ### Geit:
