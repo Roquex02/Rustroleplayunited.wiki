@@ -12,7 +12,22 @@
 ![](https://i.imgur.com/ll6PYfH.png)
 
 ### Krokodil:
-![](https://i.imgur.com/undefined.png)
+![](https://i.imgur.com/wmlXPl8.png)
 
 ### Leeuw:
-![](https://i.imgur.com/undefined.png)
+![](https://i.imgur.com/4y9ZtDA.jpg)
+
+### Olifant:
+![](https://i.imgur.com/r8hCwId.jpg)
+
+### Spin:
+![](https://i.imgur.com/a8Olbk9.png)
+
+### Struisvogel:
+![](https://i.imgur.com/gwhtDzH.jpg)
+
+### Tijger:
+![](https://i.imgur.com/SPXh9Ct.jpg)
+
+### Penguin:
+![](https://i.imgur.com/BBG4I94.jpg)
